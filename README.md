@@ -1,1 +1,1 @@
-all the anysythe is ruine 
+Product Independence Principle: Public-facing products developed by Ground State Foundry shall not constitute privileged access paths into its sovereign infrastructure. Product functionality and sovereign authority remain architecturally separate.
